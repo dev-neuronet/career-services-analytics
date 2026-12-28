@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local datasets and analysis results
+data/
+raw_data/
+processed_data/
+results/
+outputs/
+reports/
+
+# Survey data files
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Tableau workbooks and extracts
+*.twb
+*.twbx
+*.hyper
+*.tde
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# macOS files
+.DS_Store
