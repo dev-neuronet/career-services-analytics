@@ -12,6 +12,15 @@ career development services.
 
 - [Project Case Study](https://dev-neuronet.github.io/career-services.html)
 - [Interactive Analytics Demo](https://dev-neuronet.github.io/analytics-demo.html)
+- [Jupyter Notebook](notebooks/career_services_analytics.ipynb)
+
+The notebook demonstrates survey data preparation,
+satisfaction analysis, Net Promoter Score,
+sentiment analysis and keyword analysis
+using entirely synthetic survey responses.
+
+It can be run in Google Colab or Jupyter Notebook
+without downloading external datasets.
 
 ## Project Objectives
 
